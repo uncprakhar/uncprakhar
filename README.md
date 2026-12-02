@@ -14,9 +14,11 @@ Projects here:
 - [imc-options-pricer](https://github.com/uncprakhar/imc-options-pricer) -
   a C++20 Black-Scholes pricer for the IMC Low Latency Challenge, 16th among
   IIT Delhi entries
+- [rnn-from-scratch](https://github.com/uncprakhar/rnn-from-scratch) -
+  an Elman RNN in NumPy with hand-derived backpropagation through time,
+  used to forecast S&P 500 and NIFTY 50 volatility against the HAR model
 
-Currently working on recurrent networks from scratch for volatility
-forecasting.
+Currently extending the RNN work to LSTM and GRU cells.
 
 [LinkedIn](https://www.linkedin.com/in/prakhar-singh-iitd/) ·
 [Codeforces](https://codeforces.com/profile/uncprakhar) ·
